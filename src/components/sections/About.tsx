@@ -164,14 +164,13 @@ export default function About() {
 
               {[
                 "Assistant développeur",
-                "Technicien informatique applicatif",
                 "Intégrateur web",
+                "Assistant Data Analyst",
+                "Assistant Data Scientist",
                 "Testeur logiciel junior",
                 "Assistant chef de projet numérique",
                 "Développeur Low-Code / No-Code",
-                "Support applicatif",
                 "Automatisation",
-                "Administration d'outils internes",
               ].map((job) => (
                 <span
                   key={job}
