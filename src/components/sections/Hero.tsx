@@ -23,7 +23,7 @@ export default function Hero() {
           transition={{ duration: 0.8 }}
         >
           <span className="rounded-full border border-green-500 px-4 py-2 text-sm text-green-400">
-            🚀 Disponible pour une alternance • 2026
+            🚀 Disponible pour une alternance • 2027
           </span>
 
           <p className="mt-8 uppercase tracking-[0.4em] text-green-400 font-semibold">
