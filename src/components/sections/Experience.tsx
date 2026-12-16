@@ -13,11 +13,11 @@ const experiences = [
     icon: GraduationCap,
   },
   {
-    year: "2026",
+    year: "2027",
     title: "Recherche d'une alternance",
     company: "Développeur Full Stack",
     description:
-      "À la recherche d'une alternance de 24 mois afin de contribuer à des projets innovants.",
+      "À la recherche d'une alternance de 12 mois afin de contribuer à des projets innovants.",
     icon: Briefcase,
   },
 ];
