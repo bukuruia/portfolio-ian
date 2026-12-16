@@ -81,7 +81,7 @@ export default function Hero() {
             </div>
 
             <div className="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-5 text-center backdrop-blur">
-              <h3 className="text-3xl font-bold text-green-500">2026</h3>
+              <h3 className="text-3xl font-bold text-green-500">2027</h3>
               <p className="mt-2 text-gray-400">Alternance</p>
             </div>
 
