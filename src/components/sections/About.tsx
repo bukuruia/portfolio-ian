@@ -105,7 +105,7 @@ export default function About() {
                 </h3>
 
                 <p className="text-gray-400">
-                  Contrat d'apprentissage • Septembre 2026 • 2 ans
+                  Contrat d'apprentissage • Septembre 2027 • 1 an
                 </p>
               </div>
 
@@ -150,13 +150,13 @@ export default function About() {
             </h3>
 
             <p className="mb-6 text-gray-400">
-              Disponible à partir de{" "}
+              Disponible dès{" "}
               <span className="font-semibold text-green-400">
-                septembre 2026
+                 juin 2027
               </span>{" "}
-              pour une durée de{" "}
+              pour une durée d'{" "}
               <span className="font-semibold text-green-400">
-                2 ans
+                1 année
               </span>.
             </p>
 
